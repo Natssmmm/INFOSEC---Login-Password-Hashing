@@ -1,0 +1,32 @@
+{
+    "Ababat": {
+        "uid": 1,
+        "username": "Ababat",
+        "salt": "a1b2c3d4e5f6789012345678901234567890abcdef1234567890abcdef123456",
+        "password_hash": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+    },
+    "Mercado": {
+        "uid": 2,
+        "username": "Mercado",
+        "salt": "b2c3d4e5f67890123456789012345678901bcdef1234567890abcdef1234567",
+        "password_hash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4"
+    },
+    "Paras": {
+        "uid": 3,
+        "username": "Paras",
+        "salt": "c3d4e5f678901234567890123456789012cdef1234567890abcdef12345678",
+        "password_hash": "2c70e12b7a2d9d23d9c6e1e9c9f3e5c1e2d3f4e5a6b7c8d9e0f1a2b3c4d5e6"
+    },
+    "Ellaga": {
+        "uid": 4,
+        "username": "Ellaga",
+        "salt": "d4e5f6789012345678901234567890123def1234567890abcdef1234567890",
+        "password_hash": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8"
+    },
+    "ababat": {
+        "uid": 5,
+        "username": "ababat",
+        "salt": "d27acf7cef6dddfdf97075b60a6df00d003e0173b8b1c175d1d7503f31d05e44",
+        "password_hash": "0d90dc6e7b48520f3936f124635bf367e5c7c49ceb5b402e0790d24c257f992e"
+    }
+}
